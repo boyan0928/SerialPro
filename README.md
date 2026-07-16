@@ -73,7 +73,7 @@ WindowsFormsApp1/
 
 运行后的界面分为四个区域：
 
-![image-20260716161159300](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260716161159300.png)
+<img width="922" height="652" alt="Image" src="https://github.com/user-attachments/assets/65eaa491-a404-45aa-bf64-d9bfd35a5125" />
 
 ```
 ┌──────────────────────────────────────────────────────────────┐
@@ -193,7 +193,7 @@ private void OnDataReceived(byte[] data)
 
 4. 点击 "Apply" 使配置生效
 
-   ![image-20260716161409409](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260716161409409.png)
+<img width="445" height="364" alt="Image" src="https://github.com/user-attachments/assets/89814935-3671-4258-b2cc-f0fa6a0671da" />
 
 **步骤 3：验证**
 
@@ -228,7 +228,7 @@ xTools 是一款功能丰富的串口调试工具，支持：
 
 - 日志格式：支持时间戳、毫秒精度、十六进制/ASCII 双栏显示
 
-  ![image-20260716161251487](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260716161251487.png)
+<img width="1368" height="800" alt="Image" src="https://github.com/user-attachments/assets/3a8f4fae-ede4-42c9-ba56-99e871fe63b2" />
 
 ### 其他推荐串口调试工具
 
