@@ -330,7 +330,7 @@ private byte[] ParseHexString(string hex)
 6. 打开 xTools，连接 COM4，参数设为 9600-8-None-1
 7. 在程序发送区输入 HEX 数据（如 `01 03 00 00 00 01 84 0A`），点"发送十六进制"
 8. 在 xTools 中可以看到收到的数据；xTools 发送的数据也会出现在程序的接收日志区
-
+<img width="1845" height="652" alt="Image" src="https://github.com/user-attachments/assets/963f635d-b2a7-4804-a312-05351b60f7dc" />
 ---
 
 ## 常见问题
