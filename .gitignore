@@ -1,0 +1,7 @@
+# VS 缓存目录
+.vs/
+bin/
+obj/
+*.suo
+*.user
+*.vsidx
